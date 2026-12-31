@@ -16,7 +16,7 @@ The logo is the existing project brand image, copied byte-for-byte from the publ
 | Local testing, demo and release tooling | [Development guide](../development.md) |
 | Working across repositories | [GitHub workflow](../github-workflow.md) |
 | What each version delivered | [All-version index](../releases/README.md), [changelog](../../CHANGELOG.md), original GitHub Releases |
-| Current work and decisions | [Tool Issues](https://github.com/aklkbqx/agy-swap/issues), [knowledge map](knowledge-map.md), [decisions](../decisions/README.md) |
+| Current work and decisions | [Tool Issues](https://github.com/aklkbqx/agy-swap/issues), [knowledge map](knowledge-map.md), [decisions](../decisions/README.md), [PQC V4 roadmap](../plans/2026-12-30-pqc-v4-release-signing-roadmap.md) |
 
 ## Operating boundaries
 

@@ -14,6 +14,7 @@ GitHub is the project workspace. The Tool repository is public; the Site reposit
 | GitHub workspace migration execution | [Epic #5](https://github.com/aklkbqx/agy-swap/issues/5), [Milestone](https://github.com/aklkbqx/agy-swap/milestone/1) |
 | All historical versions | [Release index](releases/README.md), [machine-readable inventory](releases/index.json), [changelog](../CHANGELOG.md), [source history maintenance](releases/history-maintenance.md) |
 | Latest recorded delivery | [v2.23.7](releases/v2.23.7.md) |
+| Active roadmap & task matrix | [PQC V4 release signing roadmap](plans/2026-12-30-pqc-v4-release-signing-roadmap.md) (`AS-PQC-00..03`, `DESIGN_READY / PLANNED`) |
 | New task, PR, checkpoint, decision, release | [Templates](templates/README.md) |
 
 There is one canonical document per subject. Link existing architecture/development documentation rather than copying it into Issues. Store decisions in `docs/decisions/`, specifications in `docs/specs/`, and approved implementation plans in `docs/plans/`. An Issue records execution state and links the relevant document at its reviewed commit. Local scratch files are working material until reviewed and published.
